@@ -1,0 +1,34 @@
+{
+  "release": "2026-12-29",
+  "license": "CC-BY-SA-4.0",
+  "upstream": {
+    "name": "JMdict_e",
+    "created": "2026-07-06",
+    "sha256": "343f88789dfece1e4d1b052b4cfaca0d5bd61cb18a9ccc562066f2575d357eed"
+  },
+  "files": {
+    "data/JMdict_e_tadashumi.xml.gz": {
+      "bytes": 10741890,
+      "sha256": "a6b31eaa80e8d147b58696997e8b23035ead87146730f11f62120d95da3a529b",
+      "entries": 218542
+    },
+    "data/changes.jsonl": {
+      "bytes": 888720,
+      "sha256": "83a3e8b092ba5b3fce73cda74a3d13cc1366deb376c6c78e08425728b5dddf69",
+      "changes": 6071
+    }
+  },
+  "changes": {
+    "entry_add": 767,
+    "entry_combine": 7,
+    "entry_merge": 700,
+    "form_add": 2099,
+    "form_remove": 74,
+    "form_order": 0,
+    "form_tag_add": 5,
+    "form_tag_remove": 0,
+    "sense_pos_add": 2400,
+    "sense_misc_add": 0,
+    "sense_xref_add": 19
+  }
+}
